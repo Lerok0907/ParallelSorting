@@ -135,7 +135,7 @@ $$
 
 В репозитории используются отдельные ветки для каждой реализации:
 
-- **`main`** — общие файлы: `README.md`, `.gitignore`, `run_benchmarks.sh`, `plot_results.py`;
+- **`main`** — общие файлы: `README.md`;
 
 - **`c_pthreads`** — реализация на C с использованием POSIX threads:
   - `sort_pthreads.c` — параллельная сортировка слиянием на pthreads;
